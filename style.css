@@ -158,3 +158,91 @@ img {
     margin: 24% auto;
     background-color: #ffffff;
 }
+
+
+
+.highlights {
+  margin: 2rem 0;
+  color: #333;
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+}
+
+.highlight-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); 
+  gap: 15px; 
+  width: 90%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  padding: 1rem;
+  text-align: left;
+}
+
+.overlay h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.3rem;
+}
+
+.overlay p {
+  font-size: 0.9rem;
+  margin: 0.2rem 0;
+}
+
+
+
+@media (max-width: 768px) {
+  .highlight-grid {
+    grid-template-columns: 1fr; /* stack cards vertically on phones */
+  }
+
+  .overlay {
+    text-align: center;
+  }
+}
+
+
+
+
+
+
+
+@media screen and (max-width: 480px) {
+  .navbar {
+    flex-direction: column;
+    padding: 14px 20px;
+  }
+  .menu {
+    width: 90%;
+  }
+  .navlinks {
+    flex-direction: column;
+    align-items: start;
+  }
+}
+ 
+@media screen and (min-width: 481px) and (max-width: 768px) {
+ 
+}
